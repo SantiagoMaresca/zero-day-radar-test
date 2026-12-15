@@ -11,3 +11,7 @@ console.log(render({ name: args.name || 'world' }));
 if (args.url) {
   axios.get(args.url).then(response => console.log(response.status));
 }
+
+if (args.dev) {
+  require('vite').createServer({ server: { host: true } }).then(server => server.listen());
+}
