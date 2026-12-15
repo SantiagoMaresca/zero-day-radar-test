@@ -4,6 +4,8 @@
   "private": true,
   "description": "Throwaway repo to test the Zero-day Radar GitHub setup",
   "dependencies": {
-    "lodash": "4.17.20"
+    "axios": "0.19.2",
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
   }
 }
